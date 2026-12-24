@@ -16,6 +16,7 @@ import guestRoutes from "./routes/guestRoutes.js";
 import { verifyGroqConnection } from "./services/groqService.js";
 
 export const app = express();
+export default app;
 let groqConnectionStatus = process.env.GROQ_API_KEY ? "not-checked" : "not-configured";
 let groqModelStatus = process.env.GROQ_API_KEY ? "not-checked" : "not-configured";
 
